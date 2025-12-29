@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body style="background-color: rgb(139, 201, 221);">
+
+    <h1 style="text-align: center;">List of VILLAINS </h1>
+     <div class="container">
+        <form onsubmit="addItem(event);" name="addForm">
+        <input type="text" name="movieBox" placeholder="enter movie" oninput="removeError(event)"><br>
+        <input type="text" name="villainBox" placeholder="enter villain" oninput="removeError(event)"><br>
+        <input type="text" name="actorBox" placeholder="enter actor" oninput="removeError(event)"><br>
+        <p id="errorAdd" style="color:red;"></p>
+        <input type="submit">
+    </form>
+     </div>
+
+    <div id="ref"></div>
+
+    <!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h1 class="modal-title fs-5">Edit Villain</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <input type="text" id="editMovie" placeholder="edit movie">
+        <input type="text" id="editVillain" placeholder="edit villain">
+        <input type="text" id="editActor" placeholder="edit actor">
+        <p id="errorEdit" style="color:red;"></p>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" onclick="saveEdit();" data-bs-dismiss="modal">Save changes</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
